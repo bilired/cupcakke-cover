@@ -1,0 +1,25 @@
+{
+  "name": "cupcakke-cover",
+  "version": "0.1.0",
+  "description": "cupcakKe 专辑封面磨砂玻璃背景：在 设置 → 通用设置 → 外观 中选择专辑封面作为 Harness 背景，控件自动适配封面色调。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "platform": "web"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-settings": "^0.1.0-rc.6",
+    "@deepseek-ai/schemastery": "^0.1.0-rc.6"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" width="100%" height="80">
+  <defs>
+    <style>
+      .text-brand {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-weight: 700;
+        font-size: 34px;
+        fill: #0d1117;
+      }
+      .text-badge {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-weight: 800;
+        font-size: 16px;
+        letter-spacing: 1px;
+        fill: #ffffff;
+      }
+    </style>
+  </defs>
+
+  <!-- 香蕉 Icon -->
+  <g transform="translate(15, 14)">
+    <!-- 香蕉主体 -->
+    <path d="M 12 10 C 22 25, 24 45, 48 44 C 36 49, 15 45, 6 22 C 4 16, 6 12, 12 10 Z" fill="#FFE135" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+    <!-- 果梗 -->
+    <path d="M 12 10 L 8 4 L 5 6 L 7 12 Z" fill="#854D0E" stroke="#1E293B" stroke-width="2"/>
+    <!-- 棱线 -->
+    <path d="M 10 13 C 18 28, 20 40, 44 43" fill="none" stroke="#EAB308" stroke-width="2" stroke-linecap="round"/>
+    <!-- 尾部深色端点 -->
+    <circle cx="47.5" cy="44" r="2" fill="#854D0E"/>
+  </g>
+
+  <!-- 品牌文字 deekpsee -->
+  <text x="82" y="52" class="text-brand">deekpsee</text>
+
+  <!-- HORNESS Badge 容器 -->
+  <rect x="252" y="24" width="124" height="34" rx="6" fill="#0d1117"/>
+
+  <!-- HORNESS Badge 文字 -->
+  <text x="314" y="47" text-anchor="middle" class="text-badge">HORNESS</text>
+</svg>
